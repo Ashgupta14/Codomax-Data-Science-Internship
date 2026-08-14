@@ -1,0 +1,31 @@
+Student_ID,Student_Name,Subject,Marks
+1,Ayush Kumar,Python,85
+2,Ayush Kumar,Data Science,82
+3,Ayush Kumar,DBMS,78
+4,Ayush Kumar,Mathematics,88
+5,Ayush Kumar,Computer Networks,79
+6,Riya Sharma,Python,91
+7,Riya Sharma,Data Science,89
+8,Riya Sharma,DBMS,84
+9,Riya Sharma,Mathematics,93
+10,Riya Sharma,Computer Networks,87
+11,Arjun Verma,Python,76
+12,Arjun Verma,Data Science,81
+13,Arjun Verma,DBMS,72
+14,Arjun Verma,Mathematics,79
+15,Arjun Verma,Computer Networks,74
+16,Priya Singh,Python,88
+17,Priya Singh,Data Science,94
+18,Priya Singh,DBMS,86
+19,Priya Singh,Mathematics,90
+20,Priya Singh,Computer Networks,92
+21,Karan Patel,Python,67
+22,Karan Patel,Data Science,71
+23,Karan Patel,DBMS,69
+24,Karan Patel,Mathematics,64
+25,Karan Patel,Computer Networks,73
+26,Neha Gupta,Python,95
+27,Neha Gupta,Data Science,91
+28,Neha Gupta,DBMS,89
+29,Neha Gupta,Mathematics,96
+30,Neha Gupta,Computer Networks,94
